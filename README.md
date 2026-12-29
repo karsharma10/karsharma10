@@ -19,3 +19,11 @@
 <p align="center">
   <img src="assets/life-divider.svg" width="100%" alt="Conway's Game of Life: two glider guns firing toward each other in a loop">
 </p>
+
+<details>
+<summary>🍩 Do not click</summary>
+<br>
+<p align="center">
+  <img src="assets/ascii-donut.svg" width="100%" alt="A spinning 3D donut drawn in ASCII characters">
+</p>
+</details>
