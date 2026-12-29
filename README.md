@@ -14,3 +14,8 @@
 
 
 ```                                                                                                                              
+
+
+<p align="center">
+  <img src="assets/life-divider.svg" width="100%" alt="Conway's Game of Life: two glider guns firing toward each other in a loop">
+</p>
