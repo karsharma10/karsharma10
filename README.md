@@ -27,3 +27,7 @@
   <img src="assets/ascii-donut.svg" width="100%" alt="A spinning 3D donut drawn in ASCII characters">
 </p>
 </details>
+
+<p align="center">
+  <img src="assets/skyline-fireworks.svg" width="100%" alt="Fireworks over a city skyline at night">
+</p>
