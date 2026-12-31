@@ -29,5 +29,5 @@
 </details>
 
 <p align="center">
-  <img src="assets/skyline-fireworks.svg" width="100%" alt="Fireworks over a city skyline at night">
+  <img src="assets/skyline-fireworks.svg" width="100%" alt="Fireworks over a city skyline at night, with a drone light show that spells HELLO, then forms a smiley, a heart and a star">
 </p>
